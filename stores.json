@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Fashion Hub",
+    "category": "Clothing",
+    "floor": "Ground Floor"
+  },
+  {
+    "name": "Tech World",
+    "category": "Electronics",
+    "floor": "First Floor"
+  },
+  {
+    "name": "Beauty Lounge",
+    "category": "Cosmetics",
+    "floor": "Second Floor"
+  },
+  {
+    "name": "Sports Zone",
+    "category": "Sports",
+    "floor": "Second Floor"
+  },
+  {
+    "name": "Book Planet",
+    "category": "Books",
+    "floor": "Third Floor"
+  },
+  {
+    "name": "Kids World",
+    "category": "Toys",
+    "floor": "Ground Floor"
+  }
+]
